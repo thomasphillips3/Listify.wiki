@@ -4,7 +4,7 @@ This is pre-work for CodePath's Android for Engineers Remote Program. I am looki
 # Functionality
 The app allows a user to add, edit, and remove items on a list.  
 
-![Demo](http://i.imgur.com/ojYEc8D.gif)
+![Demo](http://i.imgur.com/x4bH2dV.gif)
 
 # Issues
 | Issue Number | Description | Fix |
