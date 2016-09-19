@@ -7,6 +7,7 @@ The app allows a user to add, edit, and remove items on a list.
 ![Demo](http://i.imgur.com/ojYEc8D.gif)
 
 # Issues
+* <strike>[Issue #1: Play sound effect when deleting item from list](https://github.com/thomasphillips3/simpletodo/issues/1)</strike>
 * [Issue #2: Persist the todo items into SQLite instead of a text file](https://github.com/thomasphillips3/simpletodo/issues/2)
 * [Issue #3: Add support for completion due dates for todo items (and display within listview item)](https://github.com/thomasphillips3/simpletodo/issues/3)
 * [Issue #4: Use a DialogFragment instead of new Activity for editing items](https://github.com/thomasphillips3/simpletodo/issues/4)
